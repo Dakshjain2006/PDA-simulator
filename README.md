@@ -20,7 +20,7 @@ This project allows users to define states, transitions, and stack operations, a
 * ✅ Acceptance by:
 
   1. Final state
-  2. Empty stack
+  2. Empty stack (used when no accept states are given)
 * 🧠 Preloaded example: **L = 0ⁿ1ⁿ**
 
 ---
@@ -38,7 +38,7 @@ This project allows users to define states, transitions, and stack operations, a
 ```
 ├── index.html     # Main UI structure
 ├── style.css      # Styling and layout
-├── app.js         # PDA logic and simulation engine
+└── app.js         # PDA logic and simulation engine
 ```
 
 ---
@@ -56,6 +56,8 @@ Transitions are defined as:
 ```
 δ(state, input, stackTop) → (nextState, push)
 ```
+
+The simulator is deterministic: when several transitions match, it takes the first one in the table and does not try the others.
 
 The system dynamically:
 
